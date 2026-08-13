@@ -1,0 +1,330 @@
+.screen {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 100svh;
+}
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  text-align: left;
+}
+
+.hint {
+  color: var(--text-dim);
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+/* buttons */
+
+.btn {
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text);
+  border-radius: 10px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: var(--accent-dark);
+  border-color: var(--accent-dark);
+  color: white;
+}
+
+.btn-secondary {
+  background: transparent;
+}
+
+.btn-danger {
+  background: var(--danger);
+  border-color: var(--danger);
+  color: #1a1a1a;
+}
+
+.btn-large {
+  width: 100%;
+  padding: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 12px;
+}
+
+.btn-small {
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+/* stepper */
+
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.stepper-value {
+  min-width: 2.5em;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* setup screen */
+
+.name-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.name-input {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: var(--text);
+  width: 100%;
+}
+
+.role-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.role-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.role-info {
+  flex: 1;
+}
+
+.role-name {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.role-team {
+  font-size: 11px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.role-team-village {
+  background: rgba(96, 165, 250, 0.15);
+  color: var(--village);
+}
+
+.role-team-werewolf {
+  background: rgba(248, 113, 113, 0.15);
+  color: var(--werewolf);
+}
+
+.role-desc {
+  color: var(--text-dim);
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+.total-row {
+  margin-top: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.total-ok {
+  color: #4ade80;
+}
+
+.total-bad {
+  color: var(--danger);
+}
+
+/* reveal screen */
+
+.reveal-screen {
+  justify-content: center;
+  text-align: center;
+}
+
+.reveal-progress {
+  color: var(--text-dim);
+  font-size: 14px;
+}
+
+.reveal-prompt {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+
+.role-card {
+  border-radius: 16px;
+  padding: 32px 20px;
+  text-align: center;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.role-team-bg-village {
+  background: radial-gradient(circle at top, rgba(96, 165, 250, 0.2), var(--bg-card));
+}
+
+.role-team-bg-werewolf {
+  background: radial-gradient(circle at top, rgba(248, 113, 113, 0.25), var(--bg-card));
+}
+
+.role-card-name {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.role-card-team {
+  color: var(--text-dim);
+  font-size: 14px;
+}
+
+.role-card-desc {
+  font-size: 15px;
+  margin: 8px 0 4px;
+}
+
+/* night / morning */
+
+.night-step {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: left;
+}
+
+.select {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+  color: var(--text);
+  width: 100%;
+}
+
+.seer-result {
+  background: rgba(192, 132, 252, 0.1);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.result-line {
+  font-size: 16px;
+}
+
+/* day / vote */
+
+.player-status-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+}
+
+.player-status-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+}
+
+.player-dead {
+  color: var(--text-dim);
+  text-decoration: line-through;
+}
+
+.dead-badge {
+  font-size: 12px;
+  text-decoration: none;
+  color: var(--danger);
+}
+
+.vote-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vote-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.vote-leading {
+  border-color: var(--danger);
+}
+
+.vote-name {
+  flex: 1;
+  font-weight: 600;
+}
+
+/* timer */
+
+.timer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.timer-display {
+  font-size: 40px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer-done {
+  color: var(--danger);
+}
+
+.timer-controls {
+  display: flex;
+  gap: 8px;
+}
